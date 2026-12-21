@@ -1,0 +1,12 @@
+:root{color-scheme:dark;--ink:#f9efdc;--muted:#dbc8b7;--dark:#1d191e;--gold:#f4bc73;--green:#bcebc8}
+*{box-sizing:border-box}body{margin:0;background:var(--dark);color:var(--ink);font-family:system-ui,sans-serif;padding:max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom));text-align:center}
+main{max-width:min(600px,calc(166dvh - 460px));min-width:min(100%,300px);margin:auto}
+header p{font:700 14px/1.2 ui-monospace,monospace;letter-spacing:.12em;color:var(--gold);margin:8px 0 4px}h1{font:900 clamp(29px,7vw,50px)/1.02 ui-monospace,monospace;letter-spacing:-.06em;margin:0 0 12px}
+.hud{display:flex;justify-content:space-between;align-items:center;text-align:left;gap:10px;background:#33262d;padding:8px 11px;font:700 14px/1.2 ui-monospace,monospace;border:1px solid #73534e;border-bottom:0}
+.screen{position:relative;border:1px solid #73534e;background:#2e2229}.cue{font:800 14px/1.2 ui-monospace,monospace;margin:0;padding:8px 2px;color:#f9e2bc;background:#382a30}.cue[data-phase="wrap"]{background:#19362c;color:#d0f7d8}.cue[data-phase="warn"]{background:#604317;color:#fff0c0}.cue[data-phase="look"]{background:#622b34;color:#ffebeb}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated}.card{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;padding:14px;background:#211923b8}.card strong{max-width:18ch;font:800 clamp(19px,4vw,29px)/1.1 ui-monospace,monospace;color:#fff1d5}.card[hidden]{display:none}
+button{border:2px solid #1b2523;border-radius:4px;background:var(--green);color:#142a22;font:900 17px/1.1 ui-monospace,monospace;text-transform:uppercase;min-height:47px;padding:10px 16px;cursor:pointer;touch-action:none}button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}#sneak{width:100%;margin-top:10px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#sneak.active{background:var(--gold)}#sneak:disabled{opacity:.55;cursor:default}
+#instructions{font-size:15px;color:var(--muted);margin:9px auto 4px;max-width:43ch}.tiny{font-size:12px;color:var(--muted);margin:7px 0 0}
+@media(max-width:450px){main{max-width:100%}}@media(max-height:530px) and (min-width:540px){body{padding-block:5px}header p,.tiny{display:none}h1{font-size:25px;margin-bottom:5px}main{max-width:430px}.hud,.cue{padding-block:4px}#sneak{margin-top:4px;min-height:40px}#instructions{margin-top:5px;font-size:14px}}
+
+#timer{color:var(--gold);font-variant-numeric:tabular-nums}#timer[data-urgent="yes"]{color:#ff9b9d}
